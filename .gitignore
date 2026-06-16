@@ -26,6 +26,11 @@ checkpoints/
 *.pth
 *.pt
 *.bin
+*.ckpt
+
+# External model dependencies (download separately)
+protection/instruct-pix2pix-main/
+protection/ldm/
 
 # IDE
 .vscode/
