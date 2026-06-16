@@ -1,0 +1,43 @@
+# Data / generated output
+sources/
+VID-Shield/
+protected_images/
+attacked_images/
+generated_videos/
+
+# Cache
+cache/
+logs/
+*.log
+nohup.out
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Model checkpoints
+checkpoints/
+*.safetensors
+*.pth
+*.pt
+*.bin
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.venv/
+venv/
